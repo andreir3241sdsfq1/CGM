@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix CSGO Legacy HvH Sandbox (Godot 4.7)",
+  "description": "CS:GO Legacy 64-tick mechanics, weapons (R8, SSG08, AWP, Deagle) and shooting range in Godot 4.7.2 Vulkan Forward+.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

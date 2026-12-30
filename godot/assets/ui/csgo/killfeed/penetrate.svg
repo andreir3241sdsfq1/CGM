@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- CS:GO Panorama Wallbang / Penetration Icon -->
+  <polygon points="12,5 19,5 19,27 12,27" fill="#FFFFFF" opacity="0.92"/>
+  <polygon points="12,13 19,13 19,19 12,19" fill="#000000" opacity="0.55"/>
+  <path d="M2 16 L11 16 M21 16 L29 16" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+  <polygon points="25,11.5 31,16 25,20.5" fill="#FFFFFF"/>
+  <path d="M20.5 11.5 L23.5 9.5 M20.5 20.5 L23.5 22.5 M10.5 12 L8 10 M10.5 20 L8 22" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"/>
+</svg>
